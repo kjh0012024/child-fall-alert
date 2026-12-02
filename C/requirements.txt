@@ -1,0 +1,12 @@
+numpy
+torch
+torchvision
+timm
+ultralytics
+lap
+opencv-python
+onnx
+onnxruntime
+pillow
+matplotlib
+# 선택: mediapipe (MediaPipe 비교용), faster-coco-eval (COCO 평가용)
