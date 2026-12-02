@@ -1,0 +1,15 @@
+{
+ "data": "upfall_A09_yolo26",
+ "out": "runs_yolo26/rule",
+ "binary": true,
+ "win": 3.0,
+ "stride": 0.5,
+ "falls": [
+  "data/fall_times_a09.csv",
+  "data/A_02/evidence/*phase_QC.csv"
+ ],
+ "ext": "data/A_02",
+ "t_tilt": 65.0,
+ "t_drop": 0.8327317978958418,
+ "both": true
+}
