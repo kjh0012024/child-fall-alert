@@ -12,6 +12,7 @@
 - [C 판정](../C/scripts/judge.py): DEPLOY, LiveJudge, Alarms.
 - [C 전처리](../C/scripts/skel.py)와 [추론](../C/scripts/train_cls.py): 학습 설정에 맞춘 입력 변환.
 - [모델 보고서](../C/docs/REPORT_C.md)와 [ONNX 측정](../C/docs/lightweight.md).
+- [팀 E의 모델 링크, 실행 노트북과 T4 측정 결과](../edge_E/README.md).
 
 D의 실행 코드는 외부 handoff_D/scripts를 import하므로 실제 배포 묶음이 저장소 C 코드와 같은 버전인지 확인해야 한다. 가중치·데이터·외부 LSTC-MDA 코드는 저장소에 포함되지 않았다. 파일 출력 구현이 모바일 실시간 연동 완료를 뜻하지 않는다.
 

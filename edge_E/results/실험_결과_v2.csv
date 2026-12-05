@@ -1,0 +1,13 @@
+﻿실험명,대상,포맷,정밀도,크기(MB),처리시간 평균(ms),처리시간 p95(ms),FPS,인원수,측정 환경,사람 매칭률(%),키포인트 오차(px),키포인트 오차(키 대비 %),ONNX 대비 키포인트 오차(px),INT8 보정,비고
+YOLO26n-pose / PyTorch / FP32,YOLO26n-pose,PyTorch,FP32,7.9,12.6,15.2,79.3,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",100,0,0,,,
+YOLO26n-pose / ONNX / FP32,YOLO26n-pose,ONNX,FP32,12.1,8.04,9.27,124.3,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",100,0,0,,,
+YOLO26n-pose / TensorRT / FP16,YOLO26n-pose,TensorRT,FP16,64.6,4.05,4.37,247.2,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",100,0.16,0.08,0.16,,크기는 TensorRT 엔진 파일 크기
+YOLO26n-pose / TensorRT / INT8,YOLO26n-pose,TensorRT,INT8,44.7,4.16,4.59,240.6,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",100,1.87,1.02,1.87,UP-Fall S1 300장,크기는 TensorRT 엔진 파일 크기
+YOLO26s-pose / PyTorch / FP32,YOLO26s-pose,PyTorch,FP32,24.2,15.57,21.14,64.2,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",100,0,0,,,
+YOLO26s-pose / ONNX / FP32,YOLO26s-pose,ONNX,FP32,41.8,13.7,14.44,73,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",100,0,0,,,
+YOLO26s-pose / TensorRT / FP16,YOLO26s-pose,TensorRT,FP16,113.6,5.55,6.82,180.3,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",100,0.14,0.08,0.14,,크기는 TensorRT 엔진 파일 크기
+YOLO26s-pose / TensorRT / INT8,YOLO26s-pose,TensorRT,INT8,59.8,4.67,5,214.1,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",99.6,1.21,0.69,1.21,UP-Fall S1 300장,크기는 TensorRT 엔진 파일 크기
+YOLO26m-pose / PyTorch / FP32,YOLO26m-pose,PyTorch,FP32,49,28.72,29.63,34.8,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",100,0,0,,,
+YOLO26m-pose / ONNX / FP32,YOLO26m-pose,ONNX,FP32,86.6,29.88,30.8,33.5,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",100,0,0,,,
+YOLO26m-pose / TensorRT / FP16,YOLO26m-pose,TensorRT,FP16,204.7,8.23,8.99,121.5,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",100,0.14,0.07,0.14,,크기는 TensorRT 엔진 파일 크기
+YOLO26m-pose / TensorRT / INT8,YOLO26m-pose,TensorRT,INT8,67,6.15,6.68,162.5,1명 (UP-Fall),"Colab Tesla T4, 입력 640x640 통일, batch 1",97.4,1.15,0.64,1.15,UP-Fall S1 300장,크기는 TensorRT 엔진 파일 크기
